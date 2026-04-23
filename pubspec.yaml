@@ -1,0 +1,41 @@
+name: quickbill
+description: "A barcode scanner billing app for retail shops."
+publish_to: 'none'
+
+version: 1.0.1+2002
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  mobile_scanner: ^5.0.0
+  http: ^1.2.1
+  pdf: ^3.10.8
+  printing: ^5.12.0
+  provider: ^6.1.2
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
+  flutter_slidable: ^3.1.0
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/app_icon.png
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/icons/app_icon.png
+  adaptive_icon_foreground_inset: 24
+  remove_alpha_ios: true
